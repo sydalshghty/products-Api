@@ -1,0 +1,25 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "بيتزا مارجريتا",
+            "price": 120,
+            "category": "بيتزا",
+            "image": "pizza1.jpg"
+        },
+        {
+            "id": 2,
+            "name": "برجر دجاج",
+            "price": 90,
+            "category": "سندوتشات",
+            "image": "burger1.jpg"
+        },
+        {
+            "id": 3,
+            "name": "عصير برتقال",
+            "price": 30,
+            "category": "مشروبات",
+            "image": "juice1.jpg"
+        }
+    ]
+}
